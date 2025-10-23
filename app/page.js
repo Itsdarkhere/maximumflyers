@@ -41,7 +41,7 @@ export default function Home() {
         <div className="relative z-10 px-6 py-20 max-w-7xl mx-auto w-full">
           {/* Mobile Layout - Centered */}
           <div className="md:hidden flex flex-col items-center text-center">
-            <div className="mb-12">
+            <div className=" shadow-2xl mb-12">
               <Image
                 src="/maximum_logo.jpeg"
                 alt="MaximumFlyers"
@@ -50,18 +50,18 @@ export default function Home() {
                 className="drop-shadow-2xl w-48 h-48"
               />
             </div>
-            <h1 className="text-4xl sm:text-5xl font-bold mb-6 text-white leading-tight">
+            <h1 className="text-5xl sm:text-5xl md:text-6xl font-bold mb-6 text-white leading-tight">
               Experience The<br />
               <span className="text-yellow-500">Ultimate Rush</span>
             </h1>
-            <p className="text-lg sm:text-xl mb-10 text-gray-300 leading-relaxed">
+            <p className="text-base sm:text-lg mb-8 text-gray-300 leading-relaxed">
               Join the skies with MaximumFlyers - where adrenaline meets freedom at 13,000 feet
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center w-full">
-              <a href="#about" className="group relative inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-black bg-yellow-500 rounded-full overflow-hidden transition-all hover:scale-105 hover:shadow-2xl hover:shadow-yellow-500/50">
+            <div className="hidden md:flex flex-col sm:flex-row gap-3 justify-center w-full">
+              <a href="#about" className="group relative inline-flex items-center justify-center px-6 py-3 text-sm sm:text-base font-bold text-black bg-yellow-500 rounded-full overflow-hidden transition-all hover:scale-105 hover:shadow-2xl hover:shadow-yellow-500/50">
                 <span className="relative z-10">Learn More</span>
               </a>
-              <a href="#social" className="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-yellow-500 border-2 border-yellow-500 rounded-full transition-all hover:bg-yellow-500/10">
+              <a href="#social" className="inline-flex items-center justify-center px-6 py-3 text-sm sm:text-base font-bold text-yellow-500 border-2 border-yellow-500 rounded-full transition-all hover:bg-yellow-500/10">
                 Connect With Us
               </a>
             </div>
@@ -106,7 +106,7 @@ export default function Home() {
       <section id="about" className="py-24 px-6 bg-gradient-to-b from-black via-zinc-950 to-zinc-900">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-5xl md:text-6xl font-bold mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4">
               About <span className="text-yellow-500">MaximumFlyers</span>
             </h2>
             <div className="w-24 h-1 bg-yellow-500 mx-auto"></div>
