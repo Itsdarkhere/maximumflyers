@@ -1,6 +1,11 @@
+'use client';
+
 import Image from "next/image";
+import { useState } from "react";
 
 export default function Home() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
   return (
     <div className="min-h-screen bg-black text-white">
       {/* Navigation */}
@@ -17,13 +22,61 @@ export default function Home() {
             <span className="text-xl font-bold text-yellow-500">MaximumFlyers</span>
           </div>
 
+          {/* Desktop Menu */}
           <div className="hidden md:flex items-center gap-8">
             <a href="#about" className="bg-yellow-500 text-black px-6 py-2 rounded-full font-semibold hover:bg-yellow-400 transition-all hover:scale-105">
               Learn More
             </a>
           </div>
+
+          {/* Mobile Hamburger */}
+          <button
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            className="md:hidden p-2 text-yellow-500 hover:text-yellow-400 transition-colors"
+            aria-label="Toggle menu"
+          >
+            <svg
+              className="w-6 h-6"
+              fill="none"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth="2"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              {isMenuOpen ? (
+                <path d="M6 18L18 6M6 6l12 12" />
+              ) : (
+                <path d="M4 6h16M4 12h16M4 18h16" />
+              )}
+            </svg>
+          </button>
         </div>
       </nav>
+
+      {/* Mobile Menu Drawer */}
+      {isMenuOpen && (
+        <div
+          className="fixed top-[73px] left-0 right-0 w-full bg-black/95 backdrop-blur-lg border-b border-yellow-500/20 md:hidden z-40"
+        >
+          <div className="flex flex-col gap-3 p-6">
+            <a
+              href="#about"
+              onClick={() => setIsMenuOpen(false)}
+              className="group relative inline-flex items-center justify-center px-6 py-3 text-base font-bold text-black bg-yellow-500 rounded-full overflow-hidden transition-all hover:scale-105 hover:shadow-2xl hover:shadow-yellow-500/50"
+            >
+              <span className="relative z-10">Learn More</span>
+            </a>
+            <a
+              href="#social"
+              onClick={() => setIsMenuOpen(false)}
+              className="inline-flex items-center justify-center px-6 py-3 text-base font-bold text-yellow-500 border-2 border-yellow-500 rounded-full transition-all hover:bg-yellow-500/10"
+            >
+              Connect With Us
+            </a>
+          </div>
+        </div>
+      )}
 
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
