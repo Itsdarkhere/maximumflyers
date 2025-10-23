@@ -18,11 +18,8 @@ export default function Home() {
           </div>
 
           <div className="hidden md:flex items-center gap-8">
-            <a href="#about" className="hover:text-yellow-500 transition-colors">About</a>
-            <a href="#services" className="hover:text-yellow-500 transition-colors">Services</a>
-            <a href="#contact" className="hover:text-yellow-500 transition-colors">Contact</a>
-            <a href="#book" className="bg-yellow-500 text-black px-6 py-2 rounded-full font-semibold hover:bg-yellow-400 transition-all hover:scale-105">
-              Book Jump
+            <a href="#about" className="bg-yellow-500 text-black px-6 py-2 rounded-full font-semibold hover:bg-yellow-400 transition-all hover:scale-105">
+              Learn More
             </a>
           </div>
         </div>
@@ -42,23 +39,22 @@ export default function Home() {
         </div>
 
         <div className="relative z-10 text-center px-6 max-w-5xl">
-          <Image
-            src="/maximum_logo.jpeg"
-            alt="MaximumFlyers"
-            width={400}
-            height={400}
-            className="mx-auto mb-8 drop-shadow-2xl"
-          />
+          <div className="mb-12 md:mb-8">
+            <Image
+              src="/maximum_logo.jpeg"
+              alt="MaximumFlyers"
+              width={400}
+              height={400}
+              className="mx-auto drop-shadow-2xl w-48 h-48 md:w-96 md:h-96"
+            />
+          </div>
           <h1 className="text-5xl md:text-7xl font-bold mb-6 text-white drop-shadow-lg">
             Experience The Ultimate Rush
           </h1>
           <p className="text-xl md:text-2xl mb-12 text-gray-200 max-w-3xl mx-auto">
             Join the skies with MaximumFlyers - where adrenaline meets freedom at 13,000 feet
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="#book" className="bg-yellow-500 text-black px-8 py-4 rounded-full text-lg font-bold hover:bg-yellow-400 transition-all hover:scale-105 shadow-xl">
-              Book Your Jump
-            </a>
+          <div className="flex justify-center">
             <a href="#about" className="border-2 border-yellow-500 text-yellow-500 px-8 py-4 rounded-full text-lg font-bold hover:bg-yellow-500 hover:text-black transition-all">
               Learn More
             </a>
@@ -117,7 +113,7 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-20 px-6 bg-zinc-900">
+      {/* <section id="services" className="py-20 px-6 bg-zinc-900">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-yellow-500">
             Our Services
@@ -149,10 +145,10 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Contact Section */}
-      <section id="contact" className="py-20 px-6 bg-gradient-to-b from-zinc-900 to-black">
+      {/* <section id="contact" className="py-20 px-6 bg-gradient-to-b from-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-8 text-yellow-500">
             Ready To Take The Leap?
@@ -176,10 +172,12 @@ export default function Home() {
               <h3 className="font-bold mb-2 text-yellow-500">Location</h3>
               <p className="text-gray-300">Skydive Center, USA</p>
             </div>
-          </div>
+          </div> */}
 
           {/* Social Media Links */}
-          <div id="social" className="flex justify-center gap-6">
+      <section id="social" className="py-20 px-6 bg-zinc-900">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="flex justify-center gap-6">
             <a
               href="https://facebook.com/maximumflyers"
               target="_blank"
